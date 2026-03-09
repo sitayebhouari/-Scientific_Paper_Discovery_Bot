@@ -1,0 +1,17 @@
+gradio==5.23.0
+groq
+faiss-cpu
+sentence-transformers==3.1.1
+transformers==4.46.3
+torch
+requests
+numpy
+langdetect
+gtts
+accelerate
+audioop-lts
+pydub
+python-docx
+statsmodels
+scikit-learn
+matplotlib
