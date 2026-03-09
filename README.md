@@ -1,34 +1,40 @@
----
-title: Arabic Scientific Paper Discovery Chatbot
-emoji: 🔬
-colorFrom: blue
-colorTo: purple
-sdk: gradio
-sdk_version: 5.23.0
-app_file: app.py
-pinned: false
-license: mit
----
+# 🔬 Scientific Paper Discovery Bot v7.4
 
-# 🔬 باحث الأوراق العلمية بالعربية
+An AI-powered academic research assistant that makes scientific literature accessible to everyone.
 
-## ✨ الميزات
-- 🔍 جلب أحدث الأوراق من arXiv (مجاناً)
-- 📖 شرح تفصيلي بالعربية لكل ورقة
-- 🌐 تقرير شامل عن اتجاهات البحث
-- 💬 محادثة ذكية RAG بالعربية
-- ⚡ بحث دلالي بـ FAISS
+## 🔗 Live Demo
+👉 [Try it on Hugging Face Spaces](https://huggingface.co/spaces/sitayeb/Scientific_Paper_Discovery_Bot)
 
-## 🚀 الإعداد
-1. أضف `GROQ_API_KEY` في Secrets
-2. انتظر تحميل النماذج
-3. ابحث واجلب وتعلّم!
+## ✨ Features
+- 📡 Dual-source fetching: arXiv + CrossRef
+- 🌐 Precision Global Search (relevance-sorted)
+- 🧠 AI Explanations via Llama 3.3 70B (Arabic & English)
+- 💬 Semantic Chat with FAISS vector search
+- 📄 One-click PDF export
+- 📊 Citation analytics dashboard
+- ⭐ Save favorite papers
+- 🔔 Auto-fetch monitoring
 
-## 🛠️ Stack
-| Component  | Technology             |
-|------------|------------------------|
-| LLM        | Llama-3.3-70B via Groq |
-| Embeddings | multilingual-MiniLM-L12|
-| Search     | FAISS                  |
-| Papers     | arXiv API (free)       |
-| Interface  | Gradio 5               |
+## 🛠️ Tech Stack
+| Component | Technology |
+|---|---|
+| Language Model | Llama 3.3 70B (Groq API) |
+| Semantic Search | FAISS + MiniLM-L12-v2 |
+| Sources | arXiv API + CrossRef API |
+| Citations | Semantic Scholar |
+| UI | Gradio |
+| PDF Export | ReportLab |
+
+## 🚀 Run Locally
+\```bash
+git clone https://github.com/YOUR_USERNAME/Scientific_Paper_Discovery_Bot.git
+cd Scientific_Paper_Discovery_Bot
+pip install -r requirements.txt
+python app.py
+\```
+
+## 🔑 Environment Variables
+\```
+GROQ_API_KEY=your_groq_api_key
+S2_API_KEY=your_semantic_scholar_key (optional)
+\```
